@@ -8,6 +8,7 @@ public class Main {
         int b = 10;
         int sum = a + b;
         System.out.println(sum);
+        System.out.println("I am the worst programmer");
     }
 
     public static int sum(int a, int b) {
